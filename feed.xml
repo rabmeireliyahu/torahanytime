@@ -2281,5 +2281,14 @@
       <itunes:duration>00:03:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>The Punching Bag - R. Avrohom Ebstein - TorahAnytime.com</title>
+      <description>The Punching Bag - R. Avrohom Ebstein - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/The%20Punching%20Bag%20-%20R.%20Avrohom%20Ebstein%20-%20TorahAnytime.com.mp3" length="2257532" type="audio/mpeg"/>
+      <guid isPermaLink="false">The Punching Bag - R. Avrohom Ebstein - TorahAnytime.com.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 07:40:49 -0000</pubDate>
+      <itunes:duration>00:03:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
