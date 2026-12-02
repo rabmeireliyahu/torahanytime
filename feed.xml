@@ -2290,5 +2290,14 @@
       <itunes:duration>00:03:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Every Jew Counts - R. Yitzchak Oelbaum - TorahAnytime.com</title>
+      <description>Every Jew Counts - R. Yitzchak Oelbaum - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/Every%20Jew%20Counts%20-%20R.%20Yitzchak%20Oelbaum%20-%20TorahAnytime.com.mp3" length="1693868" type="audio/mpeg"/>
+      <guid isPermaLink="false">Every Jew Counts - R. Yitzchak Oelbaum - TorahAnytime.com.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:42:57 -0000</pubDate>
+      <itunes:duration>00:02:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
