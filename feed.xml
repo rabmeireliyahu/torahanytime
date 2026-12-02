@@ -2291,12 +2291,21 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>The Taxi Driver - R. Mordechai Finkelman - TorahAnytime.com</title>
-      <description>The Taxi Driver - R. Mordechai Finkelman - TorahAnytime.com</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/The%20Taxi%20Driver%20-%20R.%20Mordechai%20Finkelman%20-%20TorahAnytime.com.mp3" length="1390652" type="audio/mpeg"/>
-      <guid isPermaLink="false">The Taxi Driver - R. Mordechai Finkelman - TorahAnytime.com.mp3</guid>
-      <pubDate>Wed, 02 Dec 2026 15:43:22 -0000</pubDate>
-      <itunes:duration>00:02:10</itunes:duration>
+      <title>Every Jew Counts - R. Yitzchak Oelbaum - TorahAnytime.com</title>
+      <description>Every Jew Counts - R. Yitzchak Oelbaum - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/Every%20Jew%20Counts%20-%20R.%20Yitzchak%20Oelbaum%20-%20TorahAnytime.com.mp3" length="1693868" type="audio/mpeg"/>
+      <guid isPermaLink="false">Every Jew Counts - R. Yitzchak Oelbaum - TorahAnytime.com.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:42:57 -0000</pubDate>
+      <itunes:duration>00:02:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>One Unit - R. Meir Simcha Sperling - TorahAnytime.com</title>
+      <description>One Unit - R. Meir Simcha Sperling - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/One%20Unit%20-%20R.%20Meir%20Simcha%20Sperling%20-%20TorahAnytime.com.mp3" length="1661036" type="audio/mpeg"/>
+      <guid isPermaLink="false">One Unit - R. Meir Simcha Sperling - TorahAnytime.com.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 15:43:40 -0000</pubDate>
+      <itunes:duration>00:01:59</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
