@@ -2344,5 +2344,14 @@
       <itunes:duration>00:02:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Do It Right - R. Yitzchak Oelbaum - TorahAnytime.com</title>
+      <description>Do It Right - R. Yitzchak Oelbaum - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/Do%20It%20Right%20-%20R.%20Yitzchak%20Oelbaum%20-%20TorahAnytime.com.mp3" length="1115636" type="audio/mpeg"/>
+      <guid isPermaLink="false">Do It Right - R. Yitzchak Oelbaum - TorahAnytime.com.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 19:12:39 -0000</pubDate>
+      <itunes:duration>00:01:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
