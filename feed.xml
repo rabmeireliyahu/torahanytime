@@ -2362,5 +2362,14 @@
       <itunes:duration>00:02:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Personal Story - R. Meir Simcha Sperling - TorahAnytime.com</title>
+      <description>Personal Story - R. Meir Simcha Sperling - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/Personal%20Story%20-%20R.%20Meir%20Simcha%20Sperling%20-%20TorahAnytime.com.mp3" length="2847020" type="audio/mpeg"/>
+      <guid isPermaLink="false">Personal Story - R. Meir Simcha Sperling - TorahAnytime.com.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 19:13:41 -0000</pubDate>
+      <itunes:duration>00:03:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
