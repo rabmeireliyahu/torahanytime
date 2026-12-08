@@ -2389,5 +2389,14 @@
       <itunes:duration>00:02:07</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Winning At Life - R. Hillel Eisenberg - TorahAnytime.com</title>
+      <description>Winning At Life - R. Hillel Eisenberg - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/Winning%20At%20Life%20-%20R.%20Hillel%20Eisenberg%20-%20TorahAnytime.com.mp3" length="2082788" type="audio/mpeg"/>
+      <guid isPermaLink="false">Winning At Life - R. Hillel Eisenberg - TorahAnytime.com.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 19:36:58 -0000</pubDate>
+      <itunes:duration>00:03:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
