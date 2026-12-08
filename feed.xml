@@ -2371,5 +2371,14 @@
       <itunes:duration>00:04:40</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>The Most Important Clip - R. Meir Simcha Sperling - TorahAnytime.com</title>
+      <description>The Most Important Clip - R. Meir Simcha Sperling - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/The%20Most%20Important%20Clip%20-%20R.%20Meir%20Simcha%20Sperling%20-%20TorahAnytime.com.mp3" length="4271972" type="audio/mpeg"/>
+      <guid isPermaLink="false">The Most Important Clip - R. Meir Simcha Sperling - TorahAnytime.com.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 19:35:53 -0000</pubDate>
+      <itunes:duration>00:05:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
