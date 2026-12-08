@@ -2380,5 +2380,14 @@
       <itunes:duration>00:05:44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Recognition - R. Zecharia Wallerstein ZTL - TorahAnytime.com</title>
+      <description>Recognition - R. Zecharia Wallerstein ZTL - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/Recognition%20-%20R.%20Zecharia%20Wallerstein%20ZTL%20-%20TorahAnytime.com.mp3" length="1823804" type="audio/mpeg"/>
+      <guid isPermaLink="false">Recognition - R. Zecharia Wallerstein ZTL - TorahAnytime.com.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 19:36:31 -0000</pubDate>
+      <itunes:duration>00:02:07</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
