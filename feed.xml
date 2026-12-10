@@ -2416,5 +2416,14 @@
       <itunes:duration>00:02:14</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>The Level of Bitachon - R. Yitzchak Sakhai - TorahAnytime.com</title>
+      <description>The Level of Bitachon - R. Yitzchak Sakhai - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/The%20Level%20of%20Bitachon%20-%20R.%20Yitzchak%20Sakhai%20-%20TorahAnytime.com.mp3" length="2384924" type="audio/mpeg"/>
+      <guid isPermaLink="false">The Level of Bitachon - R. Yitzchak Sakhai - TorahAnytime.com.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 12:01:15 -0000</pubDate>
+      <itunes:duration>00:04:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
