@@ -2407,5 +2407,14 @@
       <itunes:duration>00:01:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>What’s It Got to do With You？ - R. Elazar Meisels - TorahAnytime.com</title>
+      <description>What’s It Got to do With You？ - R. Elazar Meisels - TorahAnytime.com</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/torahanytime-shiurim/What%E2%80%99s%20It%20Got%20to%20do%20With%20You%EF%BC%9F%20-%20R.%20Elazar%20Meisels%20-%20TorahAnytime.com.mp3" length="1429796" type="audio/mpeg"/>
+      <guid isPermaLink="false">What’s It Got to do With You？ - R. Elazar Meisels - TorahAnytime.com.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 19:32:23 -0000</pubDate>
+      <itunes:duration>00:02:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
